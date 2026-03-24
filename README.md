@@ -24,6 +24,25 @@ Download from Kaggle into `data/`:
 - **[CONTEXT.md](CONTEXT.md)** — onboarding for developers and AI assistants (architecture, what's tried, equations).
 - **[DIAGNOSTICS.md](DIAGNOSTICS.md)** — experiment log and settled hypotheses.
 
+## Publishing to GitHub
+
+Local `main` is ready to push. **Data and `output/` are gitignored.**
+
+After [GitHub CLI](https://cli.github.com/) login:
+
+```bash
+cd /path/to/Irage
+gh auth login
+gh repo create irage-return-prediction --private --source=. --remote=origin --push
+```
+
+Or create an empty repo **irage-return-prediction** at [github.com/new](https://github.com/new), then:
+
+```bash
+git remote add origin https://github.com/yuvraj1177/irage-return-prediction.git
+git push -u origin main
+```
+
 ## License
 
 Competition data remains subject to Kaggle / host terms. Code in this repository is provided as-is for the team’s use.

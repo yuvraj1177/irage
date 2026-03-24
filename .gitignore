@@ -1,0 +1,40 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / tooling
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Competition data (large + licensing — obtain from Kaggle)
+data/*.parquet
+data/*.csv
+
+# Training outputs & submissions (regenerate with train.py / predict.py)
+output/
+
+# Pickled / numpy intermediates if ever placed at repo root
+*.pkl
